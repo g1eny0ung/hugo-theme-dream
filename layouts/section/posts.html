@@ -1,4 +1,4 @@
-{{ define "dream-archives-title" }}{{ .Params.title | default (T "archives") }}{{ end }}
+{{ define "dream-archives-title" }}{{ or (and .File .Title) (T "archives") }}{{ end }}
 
 {{ define "title" }}{{ template "dream-archives-title" . }}{{ end }}
 
