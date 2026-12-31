@@ -31,6 +31,20 @@ html {
   color: inherit;
 }
 
+#disqus_thread iframe[src*='/ads-iframe/'] {
+  display: none;
+}
+
+/* Disqus gives the ad beside recommendations no src and forces display and width inline. */
+#disqus_recommendations > iframe:not([src]) {
+  position: absolute;
+  visibility: hidden;
+}
+
+#disqus_recommendations > iframe[src*='/recommendations/'] {
+  min-width: 100%;
+}
+
 #dream-global-bg {
   position: fixed;
   top: 0;

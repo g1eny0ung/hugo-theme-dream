@@ -3229,6 +3229,16 @@ html {
 :where(#disqus_thread, #disqus_recommendations) a {
   color: inherit;
 }
+#disqus_thread iframe[src*='/ads-iframe/'] {
+  display: none;
+}
+#disqus_recommendations > iframe:not([src]) {
+  position: absolute;
+  visibility: hidden;
+}
+#disqus_recommendations > iframe[src*='/recommendations/'] {
+  min-width: 100%;
+}
 #dream-global-bg {
   position: fixed;
   top: 0;
